@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tasks</title>
+  </head>
+  <body>
+    {% block content %}
+    <ul>
+      {% for todo in tasks %}
+      <li>
+        {{ todo.title }}: {% if todo.status %}Done{% else %}Not done{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    {% endblock %}
+  </body>
+</html>
